@@ -1,0 +1,8 @@
+{
+  "name": "DevEmpire - Business Growth Hub",
+  "description": "A premium all-in-one developer portfolio and business service platform offering web/app development, video editing, social media management, and a skill-based job board.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
